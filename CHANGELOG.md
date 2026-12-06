@@ -3,17 +3,20 @@ All notable changes to this project will be documented in this file.
 
 ## 2.0.1 - 2026-12-06
 ### Changed
-- Nextcloud 35 support
+- Added Nextcloud 35 support
+- Nextcloud 31-34 still supported
 - Require Nextcloud 31
 
 ## 2.0.0 - 2026-03-21
 ### Changed
+- Added Nextcloud 31-33 support
 - Require Nextcloud 31
 - Fixed some logger issues (https://github.com/nextcloud/ransomware_protection/issues/163)
 
 ## 1.14.0 - 2022-10-25
 ### Added
-- Nextcloud 25 support
+- Nextcloud 25 support 
+  (Nextcloud 26< and >31 are not supported in any versions!)
 - Require Nextcloud 24
 
 ### Changed
