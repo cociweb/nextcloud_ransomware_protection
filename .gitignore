@@ -57,3 +57,6 @@ nbproject
 /tests/js/node_modules
 /vendor
 /.php-cs-fixer.cache
+
+# Composer lock file is not versioned
+/composer.lock

@@ -9,6 +9,7 @@
 	"description": "ransomware protection",
 	"license": "AGPL",
 	"config": {
+		"lock": false,
 		"optimize-autoloader": true,
 		"classmap-authoritative": true,
 		"platform": {
