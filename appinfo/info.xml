@@ -11,7 +11,7 @@
 ⚠️ Neither the developer nor Nextcloud GmbH give any guarantee that your files cannot be affected by another way.]]></description>
 	<version>2.0.1</version>
 	<licence>agpl</licence>
-	<author>Joas Schilling</author>
+	<author>CociWeb</author>
 	<namespace>RansomwareProtection</namespace>
 
 	<types>
@@ -22,15 +22,15 @@
 	<category>monitoring</category>
 	<category>security</category>
 
-	<website>https://github.com/nextcloud/ransomware_protection</website>
-	<bugs>https://github.com/nextcloud/ransomware_protection/issues</bugs>
-	<repository>https://github.com/nextcloud/ransomware_protection.git</repository>
+	<website>https://github.com/cociweb/ransomware_protection</website>
+	<bugs>https://github.com/cociweb/ransomware_protection/issues</bugs>
+	<repository>https://github.com/cociweb/ransomware_protection.git</repository>
 
-	<screenshot>https://github.com/nextcloud/ransomware_protection/raw/master/docs/user-notification.png</screenshot>
-	<screenshot>https://github.com/nextcloud/ransomware_protection/raw/master/docs/admin-settings.png</screenshot>
-	<screenshot>https://github.com/nextcloud/ransomware_protection/raw/master/docs/admin-notification.png</screenshot>
-	<screenshot>https://github.com/nextcloud/ransomware_protection/raw/master/docs/user-active-protection.png</screenshot>
-	<screenshot>https://github.com/nextcloud/ransomware_protection/raw/master/docs/user-paused-protection.png</screenshot>
+	<screenshot>https://github.com/cociweb/ransomware_protection/raw/master/docs/user-notification.png</screenshot>
+	<screenshot>https://github.com/cociweb/ransomware_protection/raw/master/docs/admin-settings.png</screenshot>
+	<screenshot>https://github.com/cociweb/ransomware_protection/raw/master/docs/admin-notification.png</screenshot>
+	<screenshot>https://github.com/cociweb/ransomware_protection/raw/master/docs/user-active-protection.png</screenshot>
+	<screenshot>https://github.com/cociweb/ransomware_protection/raw/master/docs/user-paused-protection.png</screenshot>
 
 	<dependencies>
 		<nextcloud min-version="35" max-version="99" />
