@@ -1,13 +1,19 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## 1.15.0 - 2023-MM-DD
+## 2.0.1 - 2026-12-06
 ### Changed
-- Require Nextcloud 24
+- Require Nextcloud 35
+
+## 2.0.0 - 2026-03-21
+### Changed
+- Require Nextcloud 31
+- Fixed some logger issues (https://github.com/nextcloud/ransomware_protection/issues/163)
 
 ## 1.14.0 - 2022-10-25
 ### Added
 - Nextcloud 25 support
+- Require Nextcloud 24
 
 ### Changed
 - Require Nextcloud 23
