@@ -104,7 +104,6 @@ class Notifier implements INotifier {
 				$notification->addParsedAction($helpAction);
 
 				return $notification;
-
 			case 'help_requested':
 				$victim = $this->userManager->get($notification->getObjectId());
 
@@ -136,7 +135,6 @@ class Notifier implements INotifier {
 				$notification->addParsedAction($imHelpingAction);
 
 				return $notification;
-
 			default:
 				// Unknown subject => Unknown notification => throw
 				throw new \InvalidArgumentException();

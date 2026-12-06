@@ -231,8 +231,6 @@ file_put_contents('../resources/extensions.txt', "\n" . implode("\n", $patterns)
 
 echo '[OK]     Added ' . count($patterns) . ' patterns from spreadsheet' . "\n";
 
-
-
 $content = file_get_contents('avepointcdn.azureedge.net.txt');
 $extensionsPerRW = explode("\n", $content);
 

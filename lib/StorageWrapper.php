@@ -23,8 +23,6 @@
 namespace OCA\RansomwareProtection;
 
 use OC\Files\Storage\Wrapper\Wrapper;
-use OCP\Files\ForbiddenException;
-use OCP\Files\Storage\IStorage;
 
 /**
  * @psalm-suppress UnusedClass

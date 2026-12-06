@@ -24,8 +24,6 @@ namespace OCA\RansomwareProtection;
 
 use OCP\App\IAppManager;
 use OCP\AppFramework\Utility\ITimeFactory;
-use OCP\Files\ForbiddenException;
-use OCP\Files\Storage\IStorage;
 use OCP\IConfig;
 use OCP\IRequest;
 use Psr\Log\LoggerInterface;

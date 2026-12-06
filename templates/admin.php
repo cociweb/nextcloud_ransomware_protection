@@ -21,7 +21,6 @@
  *
  */
 
-
 /** @var array $_ */
 /** @var \OCP\IL10N $l */
 style('ransomware_protection', 'ransomware_protection');

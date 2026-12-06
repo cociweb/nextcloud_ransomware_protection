@@ -137,7 +137,6 @@ class ApiController extends OCSController {
 			return new DataResponse([], Http::STATUS_INTERNAL_SERVER_ERROR);
 		}
 
-
 		$notification = $this->notificationManager->createNotification();
 
 		$notification->setApp('ransomware_protection')
